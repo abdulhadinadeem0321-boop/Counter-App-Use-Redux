@@ -1,0 +1,101 @@
+.counter-container {
+  background: linear-gradient(135deg, #0a0a0f, #161b22, #0a0a0f);
+  color: #fff;
+  min-height: 450px;
+  width: 500px;
+  display: flex;
+  border-radius: 20px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  overflow: hidden;
+}
+
+.counter-heading {
+  font-size: 2.5rem;
+  letter-spacing: 2px;
+  color: #00e0ff;
+  text-shadow: 0 0 15px #00e0ff;
+}
+
+.counter-display {
+  font-size: 5rem;
+  font-weight: bold;
+  color: #00e0ff;
+  text-shadow: 0 0 30px #00e0ff;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 30px 80px;
+  border-radius: 25px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+}
+
+.button-group {
+  display: flex;
+  gap: 25px;
+  position: relative;
+}
+
+.btn-wrapper {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.btn {
+  background: linear-gradient(145deg, #00e0ff, #0077ff);
+  border: none;
+  color: #fff;
+  font-size: 1.5rem;
+  font-weight: bold;
+  padding: 10px 40px;
+  border-radius: 50px;
+  cursor: pointer;
+  box-shadow: 0 0 20px rgba(0, 224, 255, 0.4);
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  box-shadow: 0 0 30px rgba(0, 224, 255, 0.8);
+}
+
+.plus {
+  background: linear-gradient(145deg, #00ff9d, #00c3ff);
+}
+
+.minus {
+  background: linear-gradient(145deg, #ff004c, #ff6f91);
+}
+
+.reset {
+  background: linear-gradient(145deg, #ff9900, #ffdd00);
+}
+
+.hover-text {
+  position: absolute;
+  padding-right: 100px;
+  top: -35px;
+  border: 1px solid #00e0ff;
+  padding-left: 10px; 
+  padding-right: 10px;
+  padding: 5px;
+  border-radius: 3px;
+  width: 100px;
+  text-align: center;
+  margin-left: -50px;
+  font-family:Verdana, Geneva, Tahoma, sans-serif;
+  background: rgba(247, 252, 253, 0.1);
+  opacity: 0;
+  font-size: 0.9rem;
+  color: #00e0ff;
+  transition: opacity 0.3s, transform 0.3s;
+  transform: translateY(10px);
+}
+
+.btn-wrapper:hover .hover-text {
+  opacity: 1;
+  transform: translateY(0);
+}
